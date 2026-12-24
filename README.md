@@ -1,54 +1,23 @@
-# Cambridge Data Science & ML Accelerator
+# Applied Data Science | Cambridge Career Accelerator
 
-This repository documents my technical development through the Cambridge Data Science with Machine Learning & AI Accelerator.
+Coursework from the Cambridge Data Science with Machine Learning & AI Accelerator. I worked across three kinds of data: tables, time series, and text.
 
-My background is in bioengineering and scientific research, and I am using the programme to build stronger skills in data analysis, statistics, machine learning and AI.
+## What I practised
 
-## Topics Covered
+| Area | Methods and tools |
+| --- | --- |
+| Data analysis | Cleaning, aggregation, feature engineering, visualisation, and statistical testing |
+| Segmentation | Feature scaling, clustering, and interpreting groups |
+| Predictive modelling | Classification, model comparison, and evaluation for imbalanced data |
+| Time-series forecasting | Time-ordered evaluation, forecast error, and comparing statistical and machine-learning methods |
+| Text analysis | Text preprocessing, topic modelling, and transformer-based methods |
 
-### Statistics and Data Analysis
+**Tools:** Python, pandas, NumPy, scikit-learn, XGBoost, TensorFlow/Keras, Matplotlib, and Jupyter.
 
-- Statistical testing and hypothesis testing
-- Regression and correlation
-- Data preprocessing and feature engineering
-- Missing data and outlier handling
-- Dimensionality reduction with PCA and t-SNE
-- Clustering and anomaly detection
+## Independent project
 
-### Machine Learning
+For a notebook, figures, and a write-up that can be reviewed in full, see my [Cancer Transcriptomics Analysis](https://github.com/karadagerhan/cancer-transcriptomics-analysis), based on an openly licensed UCI dataset.
 
-- Linear and logistic regression
-- Decision trees and Random Forest
-- Gradient Boosting and XGBoost
-- Model evaluation and hyperparameter tuning
-- Neural networks with TensorFlow
+I don't publish confidential datasets, starter materials, code, or results from partner projects.
 
-### Natural Language Processing
-
-- Text preprocessing
-- Bag of Words and TF-IDF
-- Word embeddings
-- RNNs and LSTMs
-- Transformer architectures
-
-## Tools
-
-Python · Pandas · NumPy · scikit-learn · TensorFlow · Jupyter · Matplotlib
-
-## Project Work
-
-The programme includes applied data science projects using real-world datasets. Some project work involves confidential data and materials, so proprietary datasets, code, outputs and project materials are not published in this repository.
-
-I am also applying the skills developed through the programme to independent biological data projects.
-
-### Cancer Transcriptomics Analysis
-
-My current self-directed project explores cancer gene-expression data using dimensionality reduction and unsupervised learning.
-
-[View the project](https://github.com/karadagerhan/cancer-transcriptomics-analysis)
-
-## About Me
-
-Bioengineer with research experience across biotechnology, biomaterials and pharmaceutical environments, now combining this background with data science and machine learning.
-
-[LinkedIn](https://linkedin.com/in/erhankaradag)
+[GitHub profile](https://github.com/karadagerhan) · [LinkedIn](https://www.linkedin.com/in/erhankaradag)
