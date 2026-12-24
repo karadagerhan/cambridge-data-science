@@ -2,6 +2,8 @@
 
 Coursework from the Cambridge Data Science with Machine Learning & AI Accelerator. I worked across three kinds of data: tables, time series, and text.
 
+[Customer segmentation](#customer-segmentation) · [Other coursework](#other-coursework) · [Independent research](#independent-project)
+
 ## Featured mini-project
 
 ### [Customer segmentation](customer-segmentation/README.md)
