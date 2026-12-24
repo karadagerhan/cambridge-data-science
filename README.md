@@ -2,6 +2,12 @@
 
 Coursework from the Cambridge Data Science with Machine Learning & AI Accelerator. I worked across three kinds of data: tables, time series, and text.
 
+## Featured mini-project
+
+### [Customer segmentation](customer-segmentation/README.md)
+
+I turned 951,669 order lines into 68,300 customer profiles and identified five buying patterns in a fictional retail teaching dataset. The case study explains which groups I would prioritise for retention and win-back, and what the analysis could not establish.
+
 ## What I practised
 
 | Area | Methods and tools |
