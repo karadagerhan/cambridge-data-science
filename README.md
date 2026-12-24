@@ -8,6 +8,19 @@ Coursework from the Cambridge Data Science with Machine Learning & AI Accelerato
 
 I turned 951,669 order lines into 68,300 customer profiles and identified five buying patterns in a fictional retail teaching dataset. The case study explains which groups I would prioritise for retention and win-back, and what the analysis could not establish.
 
+## Other coursework
+
+### Classification with imbalanced data
+I compared XGBoost and a neural network. I used recall to check how often the models caught the less common class, rather than relying on overall accuracy.
+
+### Time-series forecasting
+I compared seasonal ARIMA, XGBoost and LSTM models. I held out a later period and compared forecast errors without training on future observations.
+
+### Text analytics
+I preprocessed unstructured text and compared LDA with BERTopic to see how the two approaches grouped related themes.
+
+These are summaries of the methods I used. They don't include partner materials, data, code, or results.
+
 ## What I practised
 
 | Area | Methods and tools |
