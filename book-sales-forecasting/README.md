@@ -27,6 +27,6 @@ Weekly forecasts had lower percentage error in **three of four** weekly-versus-m
 
 The comparison covers two titles and one holdout per frequency. Some all-zero weeks may reflect gaps in reporting, and weekly and monthly forecasts predict different totals. I explored additional blend weights on the weekly holdout, so those results aren’t independently validated.
 
-**Data and provenance:** Nielsen BookScan workbooks were supplied through the Cambridge Data Science with Machine Learning & AI Career Accelerator. The notebook shows the saved analysis and figures; the source workbooks aren’t in this repository. The [separate synthetic-data demo](forecasting.ipynb) runs without them.
+**Data and provenance:** Nielsen BookScan workbooks were supplied through the Cambridge Data Science with Machine Learning & AI Career Accelerator. The notebook shows the saved analysis and figures; the source workbooks aren’t in this repository.
 
 [Back to selected projects](../README.md)
