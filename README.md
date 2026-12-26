@@ -1,44 +1,27 @@
-# Applied Data Science | Cambridge Career Accelerator
+# Selected Data Science Projects
 
-Coursework from the Cambridge Data Science with Machine Learning & AI Accelerator. I worked across three kinds of data: tables, time series, and text.
+I use data to answer practical questions: which customers to prioritise, how to compare forecasts fairly, and how to find patterns in text.
 
-[Customer segmentation](#customer-segmentation) · [Other coursework](#other-coursework) · [Independent research](#independent-project)
+## [Customer segmentation](customer-segmentation/README.md)
 
-## Featured mini-project
+I turned **951,669 order lines into 68,300 customer profiles** and identified five buying patterns in a fictional retail dataset. The case study shows how I went from transaction checks and clustering to recommendations for retention and win-back.
 
-### [Customer segmentation](customer-segmentation/README.md)
+## [Student dropout prediction](student-dropout-prediction/README.md)
 
-I turned 951,669 order lines into 68,300 customer profiles and identified five buying patterns in a fictional retail teaching dataset. The case study explains which groups I would prioritise for retention and win-back, and what the analysis could not establish.
+I compared XGBoost with a neural network and used recall to check whether the models caught the less common outcome.
 
-## Other coursework
+## [Book-sales forecasting](book-sales-forecasting/README.md)
 
-### Classification with imbalanced data
-I compared XGBoost and a neural network. I used recall to check how often the models caught the less common class, rather than relying on overall accuracy.
+I compared seasonal ARIMA, XGBoost and LSTM forecasts on a later period kept out of training.
 
-### Time-series forecasting
-I compared seasonal ARIMA, XGBoost and LSTM models. I held out a later period and compared forecast errors without training on future observations.
+## [Finding themes in customer reviews](customer-review-analysis/README.md)
 
-### Text analytics
-I preprocessed unstructured text and compared LDA with BERTopic to see how the two approaches grouped related themes.
+I compared how LDA and BERTopic grouped themes in unstructured text and considered what would make those themes useful to a team.
 
-These are summaries of the methods I used. They don't include partner materials, data, code, or results.
-
-## What I practised
-
-| Area | Methods and tools |
-| --- | --- |
-| Data analysis | Cleaning, aggregation, feature engineering, visualisation, and statistical testing |
-| Segmentation | Feature scaling, clustering, and interpreting groups |
-| Predictive modelling | Classification, model comparison, and evaluation for imbalanced data |
-| Time-series forecasting | Time-ordered evaluation, forecast error, and comparing statistical and machine-learning methods |
-| Text analysis | Text preprocessing, topic modelling, and transformer-based methods |
-
-**Tools:** Python, pandas, NumPy, scikit-learn, XGBoost, TensorFlow/Keras, Matplotlib, and Jupyter.
+These projects come from the **Cambridge Data Science with Machine Learning & AI Career Accelerator**. The classification, forecasting and text analysis pages cover methods only. They do not include the original materials, data, notebooks or results.
 
 ## Independent project
 
-For a notebook, figures, and a write-up that can be reviewed in full, see my [Cancer Transcriptomics Analysis](https://github.com/karadagerhan/cancer-transcriptomics-analysis), based on an openly licensed UCI dataset.
-
-I don't publish confidential datasets, starter materials, code, or results from partner projects.
+[**Cancer transcriptomics**](https://github.com/karadagerhan/cancer-transcriptomics-analysis): an exploratory analysis of 801 tumour samples, with figures and a notebook based on an openly licensed dataset.
 
 [GitHub profile](https://github.com/karadagerhan) · [LinkedIn](https://www.linkedin.com/in/erhankaradag)
