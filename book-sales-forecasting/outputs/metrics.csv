@@ -1,0 +1,11 @@
+title,model,MAE_units,WAPE_pct
+Steady paperback,Seasonal naive,19.5000,11.3723
+Steady paperback,Seasonal ARIMA,18.9410,11.0463
+Steady paperback,XGBoost,19.3781,11.3012
+Steady paperback,LSTM,28.2634,16.4831
+Steady paperback,ARIMA–LSTM blend,21.5697,12.5794
+Illustrated gift book,Seasonal naive,24.2500,9.8066
+Illustrated gift book,Seasonal ARIMA,24.2070,9.7893
+Illustrated gift book,XGBoost,24.0578,9.7289
+Illustrated gift book,LSTM,43.2671,17.4971
+Illustrated gift book,ARIMA–LSTM blend,25.7296,10.4050
